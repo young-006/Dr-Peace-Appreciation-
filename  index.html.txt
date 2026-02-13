@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine’s Day Dr. Peace</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #7b1e3a, #c94b4b, #4b134f);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.footer {
+    margin-top: 25px;
+    font-style: italic;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    bottom: -50px;
+    font-size: 20px;
+    animation: floatUp 8s linear infinite;
+    opacity: 0.6;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(-100vh) rotate(360deg); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Happy Valentine’s Day Dr. Peace ❤️</h1>
+
+    <p>
+        Today is a beautiful reminder to appreciate the wonderful people
+        who make life better simply by being who they are.
+    </p>
+
+    <p>
+        Dr. Peace, you are truly one of those rare and remarkable souls.
+        Your kindness, your patience, and the genuine care you show toward others
+        speak volumes about your heart.
+    </p>
+
+    <p>
+        You have been consistently good and thoughtful toward me,
+        offering wisdom, encouragement, and support in ways
+        that I deeply appreciate more than words can fully express.
+    </p>
+
+    <p>
+        On this special day, I celebrate not just Valentine's Day,
+        but the beautiful person you are — compassionate, graceful,
+        intelligent, and dedicated.
+    </p>
+
+    <p>
+        May God continue to bless you abundantly in your line of work.
+        May He strengthen your hands, expand your influence,
+        and reward your kindness with even greater joy.
+    </p>
+
+    <p>
+        May everything you do prosper,
+        and may your life continue to shine as a blessing to many.
+    </p>
+
+    <div class="footer">
+        With respect and heartfelt appreciation.
+    </div>
+</div>
+
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    heart.style.animationDuration = Math.random() * 5 + 5 + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 800);
+</script>
+
+</body>
+</html>
